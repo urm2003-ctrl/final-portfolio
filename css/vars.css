@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Silkscreen&display=swap');
+
+/* CSS Variables */
+:root {
+  /* colors */
+  --c-bg: #0E0D12;        /* page background */
+  --c-bg-fade: #1D2756;   /* background fade*/
+  --c-lines: #263056;     /* lines, borders, cards*/
+  --c-glow: #5B3F86;      /* nebula glow */
+  --c-sky: #7E9CC0;       /* mouse constellation lines */
+  --c-labels: #B9B7B4;    /* small labels */
+  --c-stars: #939597;     /* faint stars */
+  --c-accent: #C6A66A;    /* gold accent */
+  --c-text: #F1EEF7;      /* main text */
+
+  /* fonts */
+  --ff-heading: 'Syne', sans-serif;
+  --ff-body: 'Space Grotesk', sans-serif;
+  --ff-label: 'JetBrains Mono', monospace;
+  --ff-pixel: 'Silkscreen', monospace;
+
+  /* layout */
+  --pad: clamp(20px, 4vw, 48px);
+}

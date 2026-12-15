@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Mawrie · Portfolio</title>
+  <link rel="stylesheet" href="css/vars.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home" data-root="">
+
+  <!-- INTRO -->
+  <div id="intro">
+    <canvas id="warp" aria-hidden="true"></canvas>
+    <button type="button" class="skip label">Skip →</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="logo">Uma Mawrie</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="work/index.html">Work</a></li>
+        <li><a href="about/index.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <span class="label">New York City · <span id="clock">00:00</span></span>
+  </header>
+
+  <main>
+    <!-- one project per star -->
+    <section id="hero">
+      <canvas id="sky" aria-hidden="true"></canvas>
+
+      <div class="hero-text">
+        <h1>Uma<br>Mawrie</h1>
+        <p>Interactive and Visual Designer</p>
+      </div>
+
+      <nav id="star-links" aria-label="Projects"></nav>
+
+      <!-- star preview card -->
+      <div id="star-card" aria-hidden="true">
+        <div class="star-card-img"></div>
+        <strong class="star-card-title"></strong>
+        <span class="label star-card-meta"></span>
+        <span class="label">Click to open →</span>
+      </div>
+
+      <span class="cap-label label">Capricornus</span>
+
+      <div class="hero-foot">
+        <span class="label legend">
+          <span class="key key-client"></span>Professional work
+          <span class="key key-personal"></span>Personal work
+          <span class="legend-hint">· Click any star to open a project</span>
+        </span>
+        <span class="label">Scroll ↓</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <p>Open to internships, jobs, freelance · Open to internships, jobs, freelance · Open to internships, jobs, freelance ·&nbsp;</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer contact-sky">
+    <div class="shooting-star" aria-hidden="true"></div>
+    <span class="label">Contact</span>
+    <a href="mailto:uma.mawrie@nyu.edu" class="big-link">
+      <span class="line line1">
+        <span class="outline">Let's make</span>
+        <span class="fill" aria-hidden="true">Let's make</span>
+      </span>
+      <span class="line line2">something <span class="arrow">→</span></span>
+    </a>
+    <div class="footer-bottom">
+      <span class="label">uma.mawrie@nyu.edu</span>
+      <span class="label">
+        <a href="https://www.linkedin.com/in/uma-mawrie-614623252" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+      <span class="label">© 2026 Uma Mawrie</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
